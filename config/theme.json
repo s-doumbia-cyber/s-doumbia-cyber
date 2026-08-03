@@ -1,0 +1,25 @@
+{
+  "radii": {
+    "container": 22,
+    "panel": 18,
+    "card": 12,
+    "pill": 14
+  },
+  "shadow": {
+    "dx": 0,
+    "dy": 10,
+    "stdDeviation": 18,
+    "opacity": 0.45
+  },
+  "glow": {
+    "stdDeviation": 6
+  },
+  "statusColors": {
+    "online": "#22C55E",
+    "active": "#00D9FF",
+    "training": "#8B5CF6",
+    "roadmap": "#00D9FF",
+    "inProgress": "#F59E0B",
+    "attackSurface": "#EF4444"
+  }
+}

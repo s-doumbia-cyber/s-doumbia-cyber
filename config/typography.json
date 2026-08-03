@@ -1,0 +1,22 @@
+{
+  "fontFamilies": {
+    "primary": "Inter, Segoe UI, Arial, sans-serif",
+    "mono": "Consolas, monospace"
+  },
+  "sizes": {
+    "heroName": 30,
+    "heroTitle": 22,
+    "heroSubtitle": 18,
+    "sectionTitle": 18,
+    "badgeLabel": 10,
+    "cardLabel": 12,
+    "cardValue": 17,
+    "tableLabel": 11,
+    "footer": 10
+  },
+  "weights": {
+    "regular": 400,
+    "semibold": 600,
+    "bold": 700
+  }
+}

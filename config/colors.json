@@ -1,0 +1,30 @@
+{
+  "dark": {
+    "background": { "start": "#050816", "end": "#08111F" },
+    "card": { "start": "#101827", "end": "#0B1220" },
+    "border": "#1E293B",
+    "textPrimary": "#F8FAFC",
+    "textSecondary": "#94A3B8",
+    "textMuted": "#5E738A",
+    "cyan": "#00D9FF",
+    "blue": "#2563EB",
+    "purple": "#8B5CF6",
+    "green": "#22C55E",
+    "amber": "#F59E0B",
+    "red": "#EF4444"
+  },
+  "light": {
+    "background": { "start": "#F8FBFF", "end": "#EEF4FB" },
+    "card": { "start": "#FFFFFF", "end": "#F4F8FD" },
+    "border": "#D8E5F2",
+    "textPrimary": "#142235",
+    "textSecondary": "#4B647D",
+    "textMuted": "#7A8FA6",
+    "cyan": "#06B6D4",
+    "blue": "#0F6CBD",
+    "purple": "#7C3AED",
+    "green": "#16A34A",
+    "amber": "#F59E0B",
+    "red": "#EF4444"
+  }
+}

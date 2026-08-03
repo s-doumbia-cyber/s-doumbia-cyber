@@ -1,0 +1,29 @@
+# Requires a repo secret WAKATIME_API_KEY (from wakatime.com/settings/api-key)
+# and the WakaTime editor plugin installed + reporting time.
+# Add the markers below in README.md where the stats should appear:
+#   <!--START_SECTION:waka-->
+#   <!--END_SECTION:waka-->
+# Docs: https://github.com/athul/waka-readme
+name: WakaTime Stats
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *"   # daily at midnight UTC
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update WakaTime stats in README
+        uses: athul/waka-readme@master
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          SHOW_TITLE: true
+          SECTION_NAME: waka
+          TIME_RANGE: last_7_days
+          SHOW_TIME: true
+          SHOW_TOTAL: true
+          LANG_COUNT: 8
+          COMMIT_MESSAGE: "chore: update WakaTime metrics [skip ci]"
