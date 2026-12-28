@@ -1,8 +1,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/banner-dark.svg"><img width="100%" src="./assets/profile/banner-light.svg" alt="Souleymane Doumbia, cybersecurity student. Looking for a full-time internship in penetration testing or SOC in India, January to June 2027."></picture>
 
 <p align="center">
-<a href="https://s-doumbia-cyber.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge" alt="Portfolio"></a>
-<a href="https://s-doumbia-cyber.github.io/Souleymane_Doumbia_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-7C3AED?style=for-the-badge" alt="CV"></a>
+<a href="https://souleymanedoumbia.me/"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://souleymanedoumbia.me/Souleymane_Doumbia_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-7C3AED?style=for-the-badge" alt="CV"></a>
 <a href="https://www.linkedin.com/in/s-doumbia/"><img src="https://img.shields.io/badge/LinkedIn-s--doumbia-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="https://tryhackme.com/p/s.doumbia.cyber"><img src="https://img.shields.io/badge/TryHackMe-s.doumbia.cyber-B91C1C?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
 <a href="mailto:s.doumbia.cyber@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-047857?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
